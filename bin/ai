@@ -1,0 +1,14 @@
+#!/usr/bin/env python3
+# ai — lanzador de ai-profiles (GPL-3.0-or-later).
+# install.sh sustituye @LIBDIR@ por la ruta del paquete instalado.
+import os
+import sys
+
+LIBDIR = "@LIBDIR@"
+if LIBDIR.startswith("@"):
+    LIBDIR = os.path.join(os.path.dirname(os.path.realpath(__file__)), "..")
+sys.path.insert(0, os.path.abspath(LIBDIR))
+
+from ai_profiles.cli import main  # noqa: E402
+
+sys.exit(main())

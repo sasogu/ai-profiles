@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+*.egg-info/
+build/
+dist/
+.venv/
+# Nunca versionar datos de perfiles ni secretos
+*.env
+.env*
+auth.json
+.credentials.json
+oauth_creds.json
+gemini-credentials.json
+config.json
